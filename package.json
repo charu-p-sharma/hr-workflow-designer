@@ -1,0 +1,30 @@
+{
+  "name": "hr-workflow-designer",
+  "version": "1.0.0",
+  "description": "HR Workflow Designer - Frontend and Backend",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev:api\" \"npm run dev:app\"",
+    "dev:app": "cd app && npm run dev",
+    "dev:api": "cd api && npm run dev",
+    "build": "cd app && npm run build",
+    "build:api": "echo 'API build not required'",
+    "install:all": "npm install && cd app && npm install && cd ../api && npm install",
+    "start:api": "cd api && npm start",
+    "preview": "cd app && npm run preview"
+  },
+  "keywords": [
+    "workflow",
+    "hr",
+    "react",
+    "express"
+  ],
+  "author": "Charu Pankaj Sharma",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "dependencies": {
+    "dagre": "^0.8.5"
+  }
+}
